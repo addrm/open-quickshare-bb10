@@ -1,36 +1,33 @@
-# Open QuickShare untuk BlackBerry 10
+# Open QuickShare for BlackBerry 10
 
-Kirim dan terima file, teks, dan tautan lewat **Quick Share** (Android / Windows) di HP BlackBerry 10,
-lewat jaringan Wi-Fi yang sama.
+Send and receive files, text and links with **Quick Share** (Android / Windows) on BlackBerry 10 phones,
+over the same Wi-Fi network. Unofficial. The app's interface is in Indonesian.
 
-*Quick Share for BlackBerry 10 phones, over the same Wi-Fi network. Unofficial; the interface is in Indonesian.
-Download it under Releases.*
+Symbian version: [open-quickshare-symbian](https://github.com/addrm/open-quickshare-symbian)
 
-Versi Symbian: [open-quickshare-symbian](https://github.com/addrm/open-quickshare-symbian)
-
-| Versi 0.2.1 | |
+| Version 0.2.1 | |
 |---|---|
-| Terima dari Quick Share Windows | berhasil di HP |
-| Terima dari Android | berhasil di HP |
-| Kirim ke Quick Share Windows | berhasil di HP |
-| Kirim ke Android, menu Bagikan | belum dipastikan |
+| Receive from Quick Share for Windows | works on a phone |
+| Receive from Android | works on a phone |
+| Send to Quick Share for Windows | works on a phone |
+| Send to Android, system Share menu | not confirmed yet |
 
-"Berhasil di HP" dicoba pada versi sebelumnya. 0.2.1 memperbaiki file besar yang terputus setelah 30 detik dan
-tidak lagi mencatat sandi Wi-Fi di log; versi ini belum dicoba di HP.
+"Works on a phone" was tested with an earlier version. 0.2.1 fixes large files being cut off after 30 seconds
+and no longer writes Wi-Fi passwords to the log; it has not been tried on a phone yet.
 
-## Pasang
+## Install
 
-Unduh berkas `.bar` di Releases. Paket ini dibuat dalam mode pengembangan, jadi HP memerlukan debug token.
+Download the `.bar` file from Releases. The package is built in development mode, so the phone needs a debug token.
 
-HP dan perangkat lawan harus tersambung ke Wi-Fi yang sama. Cocokkan PIN sebelum menerima.
-Bluetooth dan Wi-Fi Direct tidak didukung.
+The phone and the other device must be on the same Wi-Fi network. Compare the PIN before you accept.
+Bluetooth and Wi-Fi Direct are not supported.
 
 ## Build
 
-Momentics NDK 10.3.1, lalu `build.bat`. Lokasi NDK ditulis langsung di skrip itu; sesuaikan dengan komputermu.
+Momentics NDK 10.3.1, then `build.bat`. The NDK path is hard-coded in that script; adjust it to your computer.
 
-## Lisensi
+## License
 
-[GPL-3.0](LICENSE). Protokol dan ikon berasal dari
-[open-quickshare](https://github.com/ignotusbucius/open-quickshare), yang berbasis
-[rquickshare](https://github.com/Martichou/rquickshare). Tidak terkait dengan Google atau BlackBerry.
+[GPL-3.0](LICENSE). The protocol and the icon come from
+[open-quickshare](https://github.com/ignotusbucius/open-quickshare), which is based on
+[rquickshare](https://github.com/Martichou/rquickshare). Not affiliated with Google or BlackBerry.
