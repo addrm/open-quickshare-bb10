@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<qnx xmlns="http://www.qnx.com/schemas/application/1.0">
+    <id>io.github.openquickshare.bb10</id>
+    <configuration name="Device-Debug">
+       <platformArchitecture>armle-v7</platformArchitecture>
+       <asset path="arm/o.le-v7-g/OpenQuickShare" entry="true" type="Qnx/Elf">OpenQuickShare</asset>
+    </configuration>
+    <configuration name="Device-Release">
+       <entryPointType>Qnx/Cascades</entryPointType>
+       <platformArchitecture>armle-v7</platformArchitecture>
+       <asset path="arm/o.le-v7/OpenQuickShare.so" entry="true" type="Qnx/Elf">OpenQuickShare.so</asset>
+    </configuration>
+    <name>Open QuickShare</name>
+    <versionNumber>0.2.1</versionNumber>
+    <buildId>7</buildId>
+    <description>Kirim dan terima file dengan Android lewat Quick Share (Wi-Fi yang sama).</description>
+    <author>Open QuickShare BB10</author>
+    <initialWindow>
+        <autoOrients>true</autoOrients>
+        <systemChrome>none</systemChrome>
+    </initialWindow>
+    <!-- icon from github.com/ignotusbucius/open-quickshare (GPL-3.0) -->
+    <icon>
+        <image>icon_110.png</image>
+        <image>icon.png</image>
+        <image>icon_144.png</image>
+    </icon>
+    <asset path="icon_110.png">icon_110.png</asset>
+    <asset path="icon.png">icon.png</asset>
+    <asset path="icon_144.png">icon_144.png</asset>
+    <asset path="assets">assets</asset>
+    <cascadesTheme>dark</cascadesTheme>
+    <permission system="true">run_native</permission>
+    <!-- save into the shared Downloads folder -->
+    <permission>access_shared</permission>
+    <!-- keep listening while minimised -->
+    <permission>run_when_backgrounded</permission>
+    <!-- incoming-offer dialog and Hub notification while minimised -->
+    <permission>post_notification</permission>
+    <!-- Share menu: "Open QuickShare" for files, file lists and text/links -->
+    <invoke-target id="io.github.openquickshare.bb10.share">
+        <invoke-target-type>application</invoke-target-type>
+        <invoke-target-name>Open QuickShare</invoke-target-name>
+        <icon><image>icon.png</image></icon>
+        <filter>
+            <action>bb.action.SHARE</action>
+            <mime-type>*</mime-type>
+            <property var="uris" value="file://"/>
+            <property var="exts" value="jpg,jpeg,png,gif,bmp,webp,mp4,3gp,mkv,avi,mov,mp3,m4a,aac,ogg,wav,amr,apk,pdf,txt,zip,doc,docx,xls,xlsx,ppt,pptx,vcf,bar"/>
+        </filter>
+        <filter>
+            <action>bb.action.SHARE</action>
+            <mime-type>filelist/mixed</mime-type>
+            <mime-type>filelist/image</mime-type>
+            <mime-type>filelist/video</mime-type>
+            <mime-type>filelist/audio</mime-type>
+            <mime-type>filelist/document</mime-type>
+            <property var="uris" value="list://"/>
+        </filter>
+        <filter>
+            <action>bb.action.SHARE</action>
+            <mime-type>text/plain</mime-type>
+            <property var="uris" value="data://local"/>
+        </filter>
+    </invoke-target>
+    <!-- tapping our Hub notification brings the app to the front -->
+    <invoke-target id="io.github.openquickshare.bb10.open">
+        <invoke-target-type>application</invoke-target-type>
+        <filter>
+            <action>bb.action.OPEN</action>
+            <mime-type>application/vnd.openquickshare</mime-type>
+        </filter>
+    </invoke-target>
+    <env var="LD_LIBRARY_PATH" value="app/native/lib:/usr/lib/qt4/lib"/>
+</qnx>
