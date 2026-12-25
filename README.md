@@ -30,4 +30,6 @@ Momentics NDK 10.3.1, then `build.bat`. The NDK path is hard-coded in that scrip
 
 [GPL-3.0](LICENSE). The protocol and the icon come from
 [open-quickshare](https://github.com/ignotusbucius/open-quickshare), which is based on
-[rquickshare](https://github.com/Martichou/rquickshare). Not affiliated with Google or BlackBerry.
+[rquickshare](https://github.com/Martichou/rquickshare). This is a modified version:
+the Wi-Fi part of the protocol was rewritten in C++ for BlackBerry 10 in December 2026.
+Not affiliated with Google or BlackBerry.
