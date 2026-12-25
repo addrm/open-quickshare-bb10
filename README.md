@@ -12,8 +12,8 @@ Symbian version: [open-quickshare-symbian](https://github.com/addrm/open-quicksh
 | Send to Quick Share for Windows | works on a phone |
 | Send to Android, system Share menu | not confirmed yet |
 
-"Works on a phone" was tested with an earlier version. 0.2.1 fixes large files being cut off after 30 seconds
-and no longer writes Wi-Fi passwords to the log; it has not been tried on a phone yet.
+0.2.1 fixes large files being cut off after 30 seconds and no longer writes Wi-Fi passwords to the log.
+It has received a large file on a phone, but needs more testing.
 
 ## Install
 
